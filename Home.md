@@ -73,7 +73,7 @@ The challenge platform requires that you are logged in with a full IBMid, and no
 
 #### Why am I seeing the error "Login with some authorized provider required."?
 
-This error is shown if you are logging in with a social-media account like GitHub. Please see the solution given for the above question, Why am I seeing the error "Failed: 401 Client Error: Unauthorized for URL"?
+This error is shown if you are logging in with a social-media account like GitHub. Please see the solution given for the above question, [Why am I seeing the error "Failed: 401 Client Error: Unauthorized for URL"?](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#why-am-i-seeing-the-error-failed-401-client-error-unauthorized-for-url).
 
 
 #### Why am I seeing the error "Your request cannot be processed. The System cannot process your request."?
