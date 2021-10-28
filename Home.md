@@ -91,8 +91,13 @@ To resolve this issue, try restarting your Python kernel by pressing the refresh
 The IBM Quantum Lab and IBM Quantum Challenge Fall 2021 teams may need to update the platform at certain points during the challenge. If you encounter this error, you should wait about 5-10 minutes before trying again. By that stage, the server should have successfully updated.
 
 
-#### Why am I seeing "File Save Error for lab-xxxx, Invalid Response: 403"?
+#### Why am I seeing "File Save Error for challenge-x.ipynb, Invalid Response: 403 Forbidden"?
 
+1. If you get this error for challenge-2.ipynb, clear the cell where interactive plots are generated. 
+
+2. If you get this error for challenge-3.ipynb you have two options to fix this issue:<br>
+**Option 1:** Go to Challenge 3b problem statement (green block) and replace normal quotation ('') with back quotations (``) for `seed_simulator=1024` and `seed_transpiler=1024`.<br>
+**Option 2:** Rename your current notebook to `challenge-3-anythingyoulike` and then go the challenge dashboard and reload the page. You should see a new `challenge-3.ipynb` created under the challenge-3 folder. Start working on the new notebook. You can copy-paste
 Try logging out and back in on the IBM Quantum platform and the challenge website. This should resolve this issue.
 
 
