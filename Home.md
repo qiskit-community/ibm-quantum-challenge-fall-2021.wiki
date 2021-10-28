@@ -36,7 +36,7 @@ We have a lot of participants at the moment. Please be patient, wait and try aga
 
 #### I encountered this error `401 : Unauthorized You are not Authenticated to do this (1)` What should I do?
 
-Please try the following on a notebook on Quantum Lab?
+Please try the following on a notebook on Quantum Lab
 ```python
 import os
 os.environ['QXToken'] = 'your token'
@@ -63,6 +63,40 @@ We will have hosted YouTube Live lectures for four application modules prior to 
 You can watch the replay [here](https://www.youtube.com/playlist?list=PLOFEBzvs-VvrKOTLs5ESjAmg9Lz8G1PON) if you missed the livestream.
 
 
-#### Still have more questions?
+## IBM Quantum Lab
+
+
+#### Why am I seeing the error "Failed: 401 Client Error: Unauthorized for URL"?
+
+The challenge platform requires that you are logged in with a full IBMid, and not a social-media account like GitHub. If you are not using an IBMid to login, please register an account using the same email you registered with. This should resolve the above error.
+
+
+#### Why am I seeing the error "Login with some authorized provider required."?
+
+This error is shown if you are logging in with a social-media account like GitHub. Please see the solution given for the above question, Why am I seeing the error "Failed: 401 Client Error: Unauthorized for URL"?
+
+
+#### Why am I seeing the error "Your request cannot be processed. The System cannot process your request."?
+
+This error may occur if you have two accounts and one is logging in automatically. To resolve this, navigate to ibm.com, disable auto login, logout, close all IBM tabs except one, and re-login to the challenge website.
+
+
+#### Why am I seeing the error "Failed: Gateway Time-out"?
+
+To resolve this issue, try restarting your Python kernel by pressing the refresh icon at the top of the Jupyter notebook/IBM Quantum Lab interface. However, keep in-mind that this will reset all of your Python variables, so you will have to re-run your notebook code cells. If this does not resolve the issue, ping @iqc21-mentor in the challenge Slack channel: #challenge-fall-2021.
+
+
+#### Why am I seeing "Error 524" when I load the IBM Quantum Lab?
+
+The IBM Quantum Lab and IBM Quantum Challenge Fall 2021 teams may need to update the platform at certain points during the challenge. If you encounter this error, you should wait about 5-10 minutes before trying again. By that stage, the server should have successfully updated.
+
+
+#### Why am I seeing "File Save Error for lab-xxxx, Invalid Response: 403"?
+
+Try logging out and back in on the IBM Quantum platform and the challenge website. This should resolve this issue.
+
+
+## Still have more questions?
 
 Please let us know if you have any additional questions in the [#challenge-fall-2021](https://ibm.co/IQC21F_Slack) in the [Qiskit Slack](https://ibm.co/joinqiskitslack) workspace. 
+
