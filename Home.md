@@ -21,13 +21,14 @@ Yes it is possible. But similar to the above question, we strongly recommend you
 For details on how to use the grader locally, Vishal Sharathchandra Bajpe - @mrvee-qC has created an awesome guide which you can check out [here](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/OfflineGraderGuide.pdf).
 
 #### How to save IBM Quantum account locally and use it to submit jobs?
-1. Go to IBM Quantum account details (https://quantum-computing.ibm.com/account). 
+1. Go to IBM Quantum [account details](https://quantum-computing.ibm.com/account). 
 1. Copy API Token
 1. In a Jupyter notebook on your local machine, type the following code:
 ```python
 from qiskit import IBMQ
 IBMQ.save_account('YOUR_TOKEN')
 ```
+You can follow [the steps below](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#how-to-check-that-i-have-challenge-provider) to verify that you have setup the account correctly and has the challenge provider linked to your account.
 
 #### How to check that I have challenge provider?
 ```python
