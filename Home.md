@@ -12,7 +12,16 @@ grade_ex1a(qiskit_module_names)
 
 #### Can I run the challenge notebooks on a local computer?
 
-Yes it is possible. But we strongly recommend you solve the exercises on the [challenge portal](http://ibm.co/challenge-fall-21). If you really want to run the exercises locally, you can download the notebooks from the [challenge repository](http://ibm.co/challenge-fall-21-repo) and run using Jupyter notebook.
+Yes it is possible. But we strongly recommend you solve the exercises on the [challenge portal](http://ibm.co/challenge-fall-21). If you really want to run the exercises locally, you can download the notebooks from the [challenge repository](http://ibm.co/challenge-fall-21-repo) and run using Jupyter notebook. Please make sure you have installed the following Qiskit version:
+
+* qiskit: 0.31.0
+* qiskit-terra: 0.18.3
+* qiskit-nature: 0.2.2
+* qiskit-finance: 0.2.1
+* qiskit-optimization: 0.2.3
+* qiskit-machine-learning: 0.2.1
+
+You can run `pip install qiskit[all]` in a terminal to install all of the Qiskit packages.
 
 #### Can we check answers on a local computer?
 
