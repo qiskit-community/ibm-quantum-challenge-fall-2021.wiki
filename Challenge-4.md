@@ -2,7 +2,7 @@
 This is likely due to memory issues when creating the job with a large and complex circuit. We are investigating the issues further. In the mean time, you can try to [run the notebooks locally](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#can-i-run-the-challenge-notebooks-on-a-local-computer) and [grade locally](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#can-we-check-answers-on-a-local-computer).
 
 #### Why am I seeing "Unable to obtain job URLs" error in `grade_ex4c`?
-Try re-run prepare_ex4c to submit another job and grade again.
+You can [follow the steps](https://qiskit.slack.com/archives/C02G3A2F1TR/p1635647261485000?thread_ts=1635643892.479600&cid=C02G3A2F1TR) mentioned by Yusheng Zhao in the challenge slack channel to resolve this issue. Alternatively, you can try re-run prepare_ex4c to submit another job and grade again.
 
 #### Can I get more meaningful error messages than `Oops 😕! Your answer is incorrect`?
 Yes, in fact we have implemented a few meaningful error messages but a bug has prevented the messages to come through when `grade_ex4c(job)` is run. Here's a work around:
