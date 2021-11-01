@@ -12,3 +12,8 @@ from qc_grader.grade import grade_job
 grade_job(job, '4c')
 ```
 However, `grade_job` only checks your answer, it does NOT submit your answer. To submit your answer, please use `grade_ex4c(job)`.
+
+#### U1 formula in Challenge 4c -Step 1
+The correct equation of U1 gate is; 
+`U1(-gamma*(L2-L1))=exp^(-i(gamma*(L2-L1)))`
+Also, be careful to use the appropriate sign in the phase of `U1`, when creating `phase_return` function.
