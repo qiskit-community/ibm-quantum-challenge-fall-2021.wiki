@@ -1,0 +1,14 @@
+#### Why am I seeing "BrokenProcessPool" error in `prepare_ex4c`?
+This is likely due to memory issues when creating the job with a large and complex circuit. We are investigating the issues further. In the mean time, you can try to run the notebooks locally and grade locally.
+
+#### Why am I seeing "Unable to obtain job URLs" error in `grade_ex4c`?
+Try re-run prepare_ex4c to submit another job and grade again
+
+#### Can I get more meaningful error messages than `Oops 😕! Your answer is incorrect`?
+Yes, in fact we have implemented a few meaningful error messages but a bug has prevented the messages to come through when `grade_ex4c(job)` is run. Here's a work around:
+
+```python
+from qc_grader.grade import grade_job
+grade_job(job, '4c')
+```
+However, `grade_job` only checks your answer, it does NOT submit your answer. To submit your answer, please use `grade_ex4c(job)`.
