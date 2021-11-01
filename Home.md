@@ -20,6 +20,21 @@ Yes it is possible. But similar to the above question, we strongly recommend you
 
 For details on how to use the grader locally, Vishal Sharathchandra Bajpe - @mrvee-qC has created an awesome guide which you can check out [here](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/OfflineGraderGuide.pdf).
 
+#### How to run account locally?
+1. Go to IBM Quantum account details (https://quantum-computing.ibm.com/account). 
+1. Copy API Token
+1. In a Jupyter notebook on your local machine, type the following code:
+```python
+from qiskit import IBMQ
+IBMQ.save_account('YOUR_TOKEN')
+```
+
+#### How to check that I have challenge provider?
+```python
+IBMQ.load_account()
+IBMQ.providers()
+```
+
 #### Do we need to download the notebooks from github?
 
 No, you can run all exercises on the [challenge portal](http://ibm.co/challenge-fall-21) itself.
@@ -113,6 +128,12 @@ If you see this error for challenge-3.ipynb you have two options to fix this iss
 
 
 ### Challenge-4
+
+#### Why am I seeing "BrokenProcessPool" error in `prepare_ex4c`?
+This is likely due to memory issues when creating the job with a large and complex circuit. We are investigating the issues further. In the mean time, you can try to run the notebooks locally and grade locally.
+
+#### Why am I seeing "Unable to obtain job URLs" error in `grade_ex4c`?
+Try re-run prepare_ex4c to submit another job and grade again
 
 
 
