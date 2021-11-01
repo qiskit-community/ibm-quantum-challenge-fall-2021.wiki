@@ -165,22 +165,7 @@ If you see this error for challenge-3.ipynb you have two options to fix this iss
 **Option 2:** Rename your current notebook to `challenge-3-_anythingyoulike_` and then go to the challenge dashboard and reload the page. You should see a new `challenge-3.ipynb` created under the challenge-3 folder. Copy-paste any code you wrote in the old notebook to the new one to start from where you left off. Then you can delete the old notebook to stop the error messages to reappear.
 
 
-### Challenge-4
-
-#### Why am I seeing "BrokenProcessPool" error in `prepare_ex4c`?
-This is likely due to memory issues when creating the job with a large and complex circuit. We are investigating the issues further. In the mean time, you can try to run the notebooks locally and grade locally.
-
-#### Why am I seeing "Unable to obtain job URLs" error in `grade_ex4c`?
-Try re-run prepare_ex4c to submit another job and grade again
-
-#### Can I get more meaningful error messages than `Oops 😕! Your answer is incorrect`?
-Yes, in fact we have implemented a few meaningful error messages but a bug has prevented the messages to come through when `grade_ex4c(job)` is run. Here's a work around:
-
-```python
-from qc_grader.grade import grade_job
-grade_job(job, '4c')
-```
-However, `grade_job` only checks your answer, it does NOT submit your answer. To submit your answer, please use `grade_ex4c(job)`.
+### [Challenge-4](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki/Challenge-4)
 
 ## Still have more questions?
 
