@@ -21,7 +21,7 @@ Yes it is possible. But we strongly recommend you solve the exercises on the [ch
 * qiskit-optimization: 0.2.3
 * qiskit-machine-learning: 0.2.1
 
-You can check Qiskit versions by running `!pip freeze | grep qiskit` in a terminal or run the following code in a Jupyter notebook cell
+You can check Qiskit versions by running `!pip freeze | grep qiskit` in a terminal or run the following code in a Jupyter notebook cell:
 
 ```python
 import qiskit.tools.jupyter
@@ -35,6 +35,13 @@ If you don't have the latest version installed. You can run `pip install qiskit[
 Yes it is possible. But similar to the above question, we strongly recommend you solve the exercises and check answers on the [challenge portal](http://ibm.co/challenge-fall-21). If you really want to check answers on a local computer, you need to install the [grading client](https://github.com/qiskit-community/Quantum-Challenge-Grader) in addition to downloading the notebooks.
 
 For details on how to use the grader locally, Vishal Sharathchandra Bajpe - @mrvee-qC has created an awesome guide which you can check out [here](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/OfflineGraderGuide.pdf).
+
+Please make sure you have installed the latest `0.8.6` version of the grader. You can verify the grader version using the following code in a Jupyter notebook cell:
+
+```python
+import qc_grader
+qc_grader.__version__
+```
 
 #### How to save IBM Quantum account locally and use it to submit jobs?
 1. Go to IBM Quantum [account details](https://quantum-computing.ibm.com/account). 
