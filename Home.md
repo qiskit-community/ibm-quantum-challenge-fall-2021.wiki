@@ -36,6 +36,8 @@ Yes it is possible. But similar to the above question, we strongly recommend you
 
 For details on how to use the grader locally, Vishal Sharathchandra Bajpe - @mrvee-qC has created an awesome guide which you can check out [here](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/OfflineGraderGuide.pdf).
 
+#### How to check the grader version?
+
 Please make sure you have installed the latest `0.8.6` version of the grader. You can verify the grader version using the following code in a Jupyter notebook cell:
 
 ```python
