@@ -121,9 +121,11 @@ The IBM Quantum Lab and IBM Quantum Challenge Fall 2021 teams may need to update
 
 ### Challenge-2
 
-#### I am having an issue with the Challenge-2f provider.
+#### Challenge-2f provider issue
 
-You may see this message `You have been not assigned to a challenge provider yet. Note that you need to pass at least one exercise, and it may take up to 12 hours to get assigned. Meanwhile, please proceed to other exercises and try again later.` even though you have been assigned the challenge provider (you can verify on the bottom of [this page](https://quantum-computing.ibm.com/account) or if you have received an email titled `You have been added to a new project in IBM Quantum`). **Try running this cell twice more to get the provider:**
+You may see this message `You have been not assigned to a challenge provider yet. Note that you need to pass at least one exercise, and it may take up to 12 hours to get assigned. Meanwhile, please proceed to other exercises and try again later.` even though you have been assigned the challenge provider (you can verify on the bottom of [this page](https://quantum-computing.ibm.com/account) or if you have received an email titled `You have been added to a new project in IBM Quantum`). 
+
+**Try running this cell twice more to get the provider:**
 ```python
 from qc_grader.util import get_challenge_provider
 provider = get_challenge_provider()
@@ -137,7 +139,7 @@ print(provider)
 ```
 As a result you should see something like this `<AccountProvider for IBMQ(hub='iqc-fall-21-n', group='challenge-m', project='somerandomnumber')>`  where `n` and `m` are some small integers. 
 
-#### Why does my Runtime job keep failing?
+#### Runtime job failed
 
 If your runtime jobs failed, it’s likely due to an empty `initial_point` or mismatch of `initial_point` with the number of parameters in the ansatz. Please double check the dimension of `initial_point` correspond to `anasatz.num_parameters`.
 
@@ -145,7 +147,7 @@ We also notice that when using `TwoLocal` ansatz, the `num_parameters` can somet
 `initial_point = np.random.random(ansatz.num_parameters)`.
 If you encounter this problem, please try `EfficientSU2` or `PauliTwoDeisgn` ansatze instead. 
 
-#### Why `Sum of amplitudes-squared does not equal one` for Challenge-2e when using QEOM?
+#### Sum of amplitudes-squared does not equal one for Challenge-2e QEOM
 
 While running QEOM in Challenge-2e you may see an error when executing the line `qeom_excited_state_solver.solve(es_problem)`, which says `Sum of amplitudes-squared does not equal one.`. [This is a bug in Qiskit Nature](https://github.com/Qiskit/qiskit-nature/issues/373). This happens when two qubit reduction is set as `true`. To solve this just avoid using two-qubit reduction for QEOM.
 
@@ -171,8 +173,14 @@ This is likely due to memory issues when creating the job with a large and compl
 #### Why am I seeing "Unable to obtain job URLs" error in `grade_ex4c`?
 Try re-run prepare_ex4c to submit another job and grade again
 
+#### Can I get more meaningful error messages than `Oops 😕! Your answer is incorrect`?
+Yes, in fact we have implemented a few meaningful error messages but a bug has prevented the messages to come through when `grade_ex4c(job)` is run. Here's a work around:
 
-
+```python
+from qc_grader.grade import grade_job
+grade_job(job, '4c')
+```
+However, `grade_job` only checks your answer, it does NOT submit your answer. To submit your answer, please use `grade_ex4c(job)`.
 
 ## Still have more questions?
 
