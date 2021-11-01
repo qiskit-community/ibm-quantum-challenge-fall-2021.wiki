@@ -1,6 +1,6 @@
 #### Why am I seeing "File Save Error for challenge-x.ipynb, Invalid Response: 403 Forbidden"?
 
-If you see this error for challenge-2.ipynb, remove/comment out the sections in the notebook that is related to the `ProgressPlot` python object.
+This is caused by the interactive Javascript plot object `ProgressPlot`. If you see this error for challenge-2.ipynb, remove/comment out the sections in the notebook that is related to the `ProgressPlot` python object.
 
 #### I am having an issue with the Challenge-2f provider.
 
