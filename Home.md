@@ -21,7 +21,14 @@ Yes it is possible. But we strongly recommend you solve the exercises on the [ch
 * qiskit-optimization: 0.2.3
 * qiskit-machine-learning: 0.2.1
 
-You can run `pip install qiskit[all]` in a terminal to install all of the Qiskit packages.
+You can check Qiskit versions by running `!pip freeze | grep qiskit` in a terminal or run the following code in a Jupyter notebook cell
+
+```python
+import qiskit.tools.jupyter
+%qiskit_version_table
+```
+
+If you don't have the latest version installed. You can run `pip install qiskit[all]` in a terminal to install all of the Qiskit packages.
 
 #### Can we check answers on a local computer?
 
