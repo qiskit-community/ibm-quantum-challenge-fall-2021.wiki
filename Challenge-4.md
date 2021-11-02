@@ -24,7 +24,7 @@ We defined this code to ensure that the precision will be evaluated correctly by
 2. Additionally, you may not add new registers in the "### DO NOT CHANGE THE CODE BELOW” section.
 3. Please fix the seed to 42 in case you want to use the transpile option.
 4. Submissions from the top 10 scorers will be examined by the judges to make sure their implementations do not violate the rules. Judges will also verify the following: 
-    - In `constraint_testing` function, you need to set the flag to 1 if and only if the solution is infeasible.
+    - In `constraint_testing` function, you need to set the flag to 1 if the solution is infeasible.
     - By `reinitialization` function, the `data_qubits` and `qr_f` must be initialized to zero.
 
 5. If you just want to experiment your code, you can use the following code to check your solution without submission. The `grade_job()` function will also return more meaningful messages when your solution is not correct to guide you. 
