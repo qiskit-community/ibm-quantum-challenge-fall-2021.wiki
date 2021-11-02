@@ -149,10 +149,16 @@ This error is shown if you are logging in with a social-media account like GitHu
 This error may occur if you have two accounts and one is logging in automatically. To resolve this, navigate to ibm.com, disable auto login, logout, close all IBM tabs except one, and re-login to the challenge website.
 
 
-#### Why am I seeing the error "Failed: Gateway Time-out"?
+#### Why am I seeing the error `Failed: Gateway Time-out` or `Failed: Bad Gateway`?
 
-To resolve this issue, try restarting your Python kernel by pressing the refresh icon at the top of the Jupyter notebook/IBM Quantum Lab interface. However, keep in-mind that this will reset all of your Python variables, so you will have to re-run your notebook code cells. If this does not resolve the issue, ping @iqc21-mentor in the challenge Slack channel: #challenge-fall-2021.
+This is due to the grading process taking longer than the time-out limit of the grading server, which is 60 seconds. You can put Jupyter notebook line magic `%%time` in a cell to check the time it takes for grading (this is an example for grading challenge 4c):
 
+```python
+%%time
+
+grade_ex4c(job)
+```
+If the time is longer than 60s, it will cause the error. You should review your answer to make it simpler.
 
 #### Why am I seeing "Error 524" when I load the IBM Quantum Lab?
 
