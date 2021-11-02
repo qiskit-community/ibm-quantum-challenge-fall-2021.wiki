@@ -44,7 +44,7 @@ Please make sure you have installed the latest `0.8.6` version of the grader. Yo
 import qc_grader
 qc_grader.__version__
 ```
-#### I encountered this error `401 : Unauthorized You are not Authenticated to do this (1)` while running the notebook locally, I have installed Grader already, What should I do?
+#### I encountered this error `Failed: 400 Client Error: Bad Request for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken` or `Failed: 401 Client Error: Unauthorized for url: https://auth-dev.quantum-computing.ibm.com/api/users/loginWithToken` while running the notebook locally, I have installed Grader already, What should I do?
 
 You can try to run the following code in your local Jupyter notebook cell.
 ```
