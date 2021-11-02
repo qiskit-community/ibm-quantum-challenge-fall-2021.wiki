@@ -44,6 +44,24 @@ Please make sure you have installed the latest `0.8.6` version of the grader. Yo
 import qc_grader
 qc_grader.__version__
 ```
+#### I encountered this error `401 : Unauthorized You are not Authenticated to do this (1)` while running the notebook locally, I have installed Grader already, What should I do?
+
+You can try to run the following code in your local Jupyter notebook cell.
+```
+%env QXToken=YOUR_IBM_QUANTUM_TOKEN
+%env QC_GRADING_ENDPOINT=https://qac-grading.quantum-computing.ibm.com
+%env QXAuthURL=https://auth.quantum-computing.ibm.com/api
+```
+You can may need to run these again every time after restarting kernel. You can verify these environmental variables by running the following code:
+
+```python
+import os
+
+print((os.environ['QXToken'],
+os.environ['QC_GRADING_ENDPOINT'],
+os.environ['QXAuthURL']))
+```
+If you [follow these steps](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#how-to-save-ibm-quantum-account-locally-and-use-it-to-submit-jobs) to find your IBM Quantum token.
 
 #### How to save IBM Quantum account locally and use it to submit jobs?
 1. Go to IBM Quantum [account details](https://quantum-computing.ibm.com/account). 
