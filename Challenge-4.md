@@ -1,3 +1,24 @@
+#### Grader update announcement
+
+We updated the 4c grader with new seed (42 instead of 12345) and shots (512 instead of 1000) for the simulator for more accurate grading. This change will have NO impact in terms of scores, but your current solutions may not be able to pass the new grader. We have tested the top 5 solutions, and found one case that did not pass the new version (0.8.7). We encourage everyone to resubmit their code using the updated grader and let us know if your previous submissions could not pass the new grader.
+
+**To qualify for the top 10, your solution will need to be graded using the new 0.8.7 grader before the judges perform the manual check after the end of the challenge.**
+
+#### Upgrade grader (0.8.7)
+If you are installing the grader locally, you can update your grader using the following code in a Jupyter notebook cell:
+```python
+!pip install qc_grader --upgrade
+```
+You can verify the grader version by running the following code (you may need to restart Jupyter notebook kernel for changes)
+```python
+import qc_grader
+qc_grader.__version__
+```
+you should see 0.8.7 in the output of the cell.
+
+
+If you are running your notebook on IBM Quantum Lab, the grader version will be updated soon. Please wait for a later announcement on the Slack channel.
+
 #### 4c Rules Reminder
 1. You may not change the submission code in the “### DO NOT CHANGE THE CODE BELOW” section.
 We defined this code to ensure that the precision will be evaluated correctly by the grader. In order to judge everyone’s code fairly, please do not change the parameter (p, alpha, beta, gamma) and the function arguments. 
