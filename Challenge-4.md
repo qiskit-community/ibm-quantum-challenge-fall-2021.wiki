@@ -16,7 +16,7 @@ qc_grader.__version__
 ```
 you should see 0.8.7 in the output of the cell.
 
-If you are running your notebook on IBM Quantum Lab, you can also update the grader using the same code mentioned above, if they are not already updated.
+If you are running your notebook on IBM Quantum Lab, you can also update the grader using the same code mentioned above, if it is not already updated.
 
 #### 4c Rules Reminder
 1. You may not change the submission code in the “### DO NOT CHANGE THE CODE BELOW” section.
