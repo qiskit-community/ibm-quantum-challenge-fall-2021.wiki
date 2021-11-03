@@ -7,7 +7,7 @@ We updated the 4c grader with new seed (42 instead of 12345) and shots (512 inst
 #### Upgrade grader (0.8.7)
 If you are installing the grader locally, you can update your grader using the following code in a Jupyter notebook cell:
 ```python
-!pip install qc_grader --upgrade
+!pip install --upgrade git+https://github.com/qiskit-community/Quantum-Challenge-Grader.git
 ```
 You can verify the grader version by running the following code (you may need to restart Jupyter notebook kernel for changes)
 ```python
