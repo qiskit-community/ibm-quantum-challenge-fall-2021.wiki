@@ -36,3 +36,10 @@ However, `grade_job` only checks your answer, it does NOT submit your answer. To
 
 6. When you have solved the last exercise 4c, please DM your code to @Kifumi Numata! The challenge development team would like to have a head start on evaluating your code. 
 7. We will also be creating a folder on our public github repo for our participants to share their solutions after the challenge concludes, including other approaches or methods for solving 4c, such as using Grover circuit, etc. 
+
+#### Penalty equations in 4c
+There were some inconsistencies between the text and the formula.<br>
+The correct equation of penalty(z) in **"General Approach"** and **"Step 5 Penalty Dephasing"** is;
+<img src="https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/4c_penalty_eq.jpg"  width="700"><br>
+The correct equation in **"Step 4 Constraint Testing"** is;
+<img src="https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/4c_step4.png"  width="700">
