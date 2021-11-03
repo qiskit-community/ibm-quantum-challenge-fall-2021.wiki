@@ -16,7 +16,7 @@ qc_grader.__version__
 ```
 you should see 0.8.7 in the output of the cell.
 
-If you are running your notebook on IBM Quantum Lab, an update will come soon to update the grader version to 0.8.7. You can also update the grader using the same code mentioned above, if it is not already updated automatically.
+If you are running your notebook on IBM Quantum Lab, an update will come soon to update the grader version to 0.8.7. You can also update the grader using the same code mentioned above, if it is not already updated automatically. Once the new grader (0.8.7) has been pushed to and available in Quantum Lab you can update the your environment (to pick up the new grader) by [reseting your notebook pod](https://quantum-computing.ibm.com/lab/docs/iql/troubleshooting#reset-your-notebook-pod): From the `File` menu in Quantum Lab, choose `Hub Control Panel`, select `Stop My Lab` (this may take a minute), then select `Start My Server`.
 
 #### 4c Rules Reminder
 1. You may not change the submission code in the “### DO NOT CHANGE THE CODE BELOW” section.
