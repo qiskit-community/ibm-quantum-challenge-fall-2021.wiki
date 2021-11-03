@@ -1,3 +1,22 @@
+#### 4c Rules Reminder
+1. You may not change the submission code in the “### DO NOT CHANGE THE CODE BELOW” section.
+We defined this code to ensure that the precision will be evaluated correctly by the grader. In order to judge everyone’s code fairly, please do not change the parameter (p, alpha, beta, gamma) and the function arguments. 
+2. Additionally, you may not add new registers in the "### DO NOT CHANGE THE CODE BELOW” section.
+3. Please fix the seed to 42 in case you want to use the transpile option.
+4. Submissions from the top 10 scorers will be examined by the judges to make sure their implementations do not violate the rules. Judges will also verify the following: 
+    - In `constraint_testing` function, you need to set the flag to 1 if the solution is infeasible.
+    - By `reinitialization` function, the `data_qubits` and `qr_f` must be initialized to zero.
+
+5. If you just want to experiment your code, you can use the following code to check your solution without submission. The `grade_job()` function will also return more meaningful messages when your solution is not correct to guide you. 
+```python
+from qc_grader.grade import grade_job
+grade_job(job, '4c')
+```
+However, `grade_job` only checks your answer, it does NOT submit your answer. To submit your answer, please use `grade_ex4c(job)`.
+
+6. When you have solved the last exercise 4c, please DM your code to @Kifumi Numata! The challenge development team would like to have a head start on evaluating your code. 
+7. We will also be creating a folder on our public github repo for our participants to share their solutions after the challenge concludes, including other approaches or methods for solving 4c, such as using Grover circuit, etc. 
+
 #### Why am I seeing "BrokenProcessPool" error in `prepare_ex4c`?
 This is likely due to [memory issues](https://github.com/Qiskit/qiskit-terra/issues/5895) when creating the job with a large and complex circuit. We are investigating the issues further. In the mean time, you can try to [run the notebooks locally](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#can-i-run-the-challenge-notebooks-on-a-local-computer) and [grade locally](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#can-we-check-answers-on-a-local-computer).
 
@@ -17,25 +36,6 @@ However, `grade_job` only checks your answer, it does NOT submit your answer. To
 The correct equation of U1 gate is; 
 `U1(-gamma*(L2-L1))=exp^(-i(gamma*(L2-L1)))`
 Also, be careful to use the appropriate sign in the phase of `U1`, when creating `phase_return` function.
-
-#### 4c Rules Reminder
-1. You may not change the submission code in the “### DO NOT CHANGE THE CODE BELOW” section.
-We defined this code to ensure that the precision will be evaluated correctly by the grader. In order to judge everyone’s code fairly, please do not change the parameter (p, alpha, beta, gamma) and the function arguments. 
-2. Additionally, you may not add new registers in the "### DO NOT CHANGE THE CODE BELOW” section.
-3. Please fix the seed to 42 in case you want to use the transpile option.
-4. Submissions from the top 10 scorers will be examined by the judges to make sure their implementations do not violate the rules. Judges will also verify the following: 
-    - In `constraint_testing` function, you need to set the flag to 1 if the solution is infeasible.
-    - By `reinitialization` function, the `data_qubits` and `qr_f` must be initialized to zero.
-
-5. If you just want to experiment your code, you can use the following code to check your solution without submission. The `grade_job()` function will also return more meaningful messages when your solution is not correct to guide you. 
-```python
-from qc_grader.grade import grade_job
-grade_job(job, '4c')
-```
-However, `grade_job` only checks your answer, it does NOT submit your answer. To submit your answer, please use `grade_ex4c(job)`.
-
-6. When you have solved the last exercise 4c, please DM your code to @Kifumi Numata! The challenge development team would like to have a head start on evaluating your code. 
-7. We will also be creating a folder on our public github repo for our participants to share their solutions after the challenge concludes, including other approaches or methods for solving 4c, such as using Grover circuit, etc. 
 
 #### Penalty equations in 4c
 There were some inconsistencies between the text and the formula.<br>
