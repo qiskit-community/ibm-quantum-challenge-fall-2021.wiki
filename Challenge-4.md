@@ -37,6 +37,12 @@ However, `grade_job` only checks your answer, it does NOT submit your answer. To
 6. When you have solved the last exercise 4c, please DM your code to @Kifumi Numata! The challenge development team would like to have a head start on evaluating your code. 
 7. We will also be creating a folder on our public github repo for our participants to share their solutions after the challenge concludes, including other approaches or methods for solving 4c, such as using Grover circuit, etc. 
 
+#### 4c Solution submission guideline
+1. For those who have completed challenge 4c and are among the top 20 based on the updated challenge stats, please make sure to share your current solution to @Kifumi Numata by DM.
+2. Please use [submission_template.py](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/blob/main/guide/submission_template.py) when sharing your code to @Kifumi Numata
+3. We encourage people to submit their most successful solution so far using the attached template even if you still intend to work on further improving your score. In case your best score violates the rule, then your next best score will become your score.
+4. Please do not share your token in your submissions. And make sure to generate a new token after the challenge to mitigate any issues.
+
 #### Why am I seeing "BrokenProcessPool" error in `prepare_ex4c`?
 This is likely due to [memory issues](https://github.com/Qiskit/qiskit-terra/issues/5895) when creating the job with a large and complex circuit. We are investigating the issues further. In the mean time, you can try to [run the notebooks locally](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#can-i-run-the-challenge-notebooks-on-a-local-computer) and [grade locally](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#can-we-check-answers-on-a-local-computer).
 
