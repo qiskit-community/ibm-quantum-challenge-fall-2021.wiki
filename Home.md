@@ -86,6 +86,31 @@ You should see something like this in the output of the cell.
 ```
 The first provider is the open provider for every registered user and the second one is the challenge provider used specifically for this challenge.
 
+#### How can I retrieve jobs that I have submitted?
+
+##### Retrieve circuit jobs
+
+For circuit jobs (not runtime), you can find the list of jobs you have submitted [here](https://quantum-computing.ibm.com/jobs). Find the job id and provider information of the job that you want to retrieve. Job id is a 24-bit string that looks like this `618263437fa11e475d5ad196` under the `Id` column on the Jobs page. Provider is shown in this format `HUB_NAME/GROUP_NAME/PROJECT_NAME`. Use this information to retrieve jobs with the following code:
+
+```python
+from qiskit import IBMQ
+IBMQ.load_account()
+provider = IBMQ.get_provider(hub='HUB_NAME', group='GROUP_NAME', project='PROJECT_NAME')
+backend = provider.get_backend('ibmq_qasm_simulator')
+job = backend.retrieve_job('JOB_ID')
+```
+
+##### Retrieve runtime program jobs
+
+For program jobs (runtime), you can find the list of jobs you have submitted [here](https://quantum-computing.ibm.com/jobs?jobs=runtime). Similar to retrieving ordinary circuit jobs, you will need the job id and provider information. The difference is that runtime job is retrieve on the provider level, not the backend level, with different method:
+
+```python
+from qiskit import IBMQ
+IBMQ.load_account()
+provider = IBMQ.get_provider(hub='HUB_NAME', group='GROUP_NAME', project='PROJECT_NAME')
+job = provider.runtime.job('JOB_ID')
+```
+
 #### Do we need to download the notebooks from github?
 
 No, you can run all exercises on the [challenge portal](http://ibm.co/challenge-fall-21) itself.
