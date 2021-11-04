@@ -102,7 +102,7 @@ job = backend.retrieve_job('JOB_ID')
 
 ##### Retrieve runtime program jobs
 
-For program jobs (runtime), you can find the list of jobs you have submitted [here](https://quantum-computing.ibm.com/jobs?jobs=runtime). Similar to retrieving ordinary circuit jobs, you will need the job id and provider information. The difference is that runtime job is retrieve on the provider level, not the backend level, with different method:
+For program jobs (runtime), you can find the list of jobs you have submitted [here](https://quantum-computing.ibm.com/jobs?jobs=runtime). Similar to [retrieving ordinary circuit jobs](https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021/wiki#retrieve-circuit-jobs), you will need the job id and provider information. The difference is that runtime job is retrieve on the provider level, not the backend level, with different method:
 
 ```python
 from qiskit import IBMQ
