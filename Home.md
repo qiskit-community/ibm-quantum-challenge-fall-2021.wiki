@@ -38,7 +38,7 @@ For details on how to use the grader locally, Vishal Sharathchandra Bajpe - @mrv
 
 #### How to check the grader version?
 
-Please make sure you have installed the latest `0.8.7` version of the grader. You can verify the grader version using the following code in a Jupyter notebook cell:
+Please make sure you have installed the latest `0.8.8` version of the grader. You can verify the grader version using the following code in a Jupyter notebook cell:
 
 ```python
 import qc_grader
