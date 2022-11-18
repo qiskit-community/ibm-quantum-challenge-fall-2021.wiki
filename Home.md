@@ -51,6 +51,7 @@ You can try to run the following code in your local Jupyter notebook cell.
 %env QXToken=YOUR_IBM_QUANTUM_TOKEN
 %env QC_GRADING_ENDPOINT=https://qac-grading.quantum-computing.ibm.com
 %env QXAuthURL=https://auth.quantum-computing.ibm.com/api
+%env QC_GRADE_ONLY=true
 ```
 You can may need to run these again every time after restarting kernel. You can verify these environmental variables by running the following code:
 
